@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Progress and Range Tags Example</title>
+</head>
+<body>
+
+    <h1>Student Training Dashboard</h1>
+
+    <p>
+        This webpage demonstrates the use of Progress and Range tags.
+        The progress bars show the completion status of different courses,
+        while the range sliders allow users to adjust settings such as
+        volume, brightness, and learning speed.
+    </p>
+
+    <form>
+
+        <fieldset>
+            <legend>Course Progress</legend>
+
+            <label>HTML Course Completion:</label><br>
+            <progress value="90" max="100"></progress>
+            <p>90% Completed</p>
+
+            <label>CSS Course Completion:</label><br>
+            <progress value="75" max="100"></progress>
+            <p>75% Completed</p>
+
+            <label>JavaScript Course Completion:</label><br>
+            <progress value="60" max="100"></progress>
+            <p>60% Completed</p>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>System Settings</legend>
+
+            <label for="volume">
+                Volume Control:
+            </label><br>
+            <input type="range"
+                   id="volume"
+                   name="volume"
+                   min="0"
+                   max="100"
+                   value="50">
+            <br><br>
+
+            <label for="brightness">
+                Brightness Control:
+            </label><br>
+            <input type="range"
+                   id="brightness"
+                   name="brightness"
+                   min="0"
+                   max="100"
+                   value="70">
+            <br><br>
+
+            <label for="speed">
+                Learning Speed:
+            </label><br>
+            <input type="range"
+                   id="speed"
+                   name="speed"
+                   min="1"
+                   max="10"
+                   value="5">
+            <br><br>
+
+        </fieldset>
+
+        <input type="submit" value="Save Settings">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>

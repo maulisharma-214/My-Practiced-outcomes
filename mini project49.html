@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register and Login Form</title>
+</head>
+<body>
+
+    <h1>User Registration and Login Form</h1>
+
+    <!-- Registration Form -->
+
+    <fieldset>
+        <legend>User Registration Form</legend>
+
+        <form>
+
+            <label for="fname">Full Name:</label><br>
+            <input type="text" id="fname" name="fname"
+                   placeholder="Enter Full Name" required>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter Email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter Phone Number">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            <label for="gender">Gender:</label><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+
+            <label for="course">Course:</label><br>
+            <select id="course" name="course">
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Tech</option>
+                <option>MCA</option>
+            </select>
+            <br><br>
+
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username"
+                   placeholder="Create Username">
+            <br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password"
+                   placeholder="Create Password">
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+
+        </form>
+    </fieldset>
+
+    <br><br>
+
+    <!-- Login Form -->
+
+    <fieldset>
+        <legend>User Login Form</legend>
+
+        <form>
+
+            <label for="loginuser">Username:</label><br>
+            <input type="text" id="loginuser" name="loginuser"
+                   placeholder="Enter Username">
+            <br><br>
+
+            <label for="loginpass">Password:</label><br>
+            <input type="password" id="loginpass" name="loginpass"
+                   placeholder="Enter Password">
+            <br><br>
+
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset">
+
+        </form>
+    </fieldset>
+
+</body>
+</html>

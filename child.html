@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Child Selector Example</title>
+
+    <style>
+
+        /* Child Selector */
+        .container > p {
+            color: white;
+            background-color: blue;
+            font-size: 20px;
+            padding: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Child Selector Example</h1>
+
+    <div class="container">
+
+        <p>
+            This paragraph is a direct child of the div.
+            Therefore, the Child Selector will apply styles to it.
+        </p>
+
+        <p>
+            This is another direct child paragraph inside the div.
+            It will also be styled.
+        </p>
+
+        <section>
+            <p>
+                This paragraph is inside a section element.
+                It is not a direct child of the div, so the Child Selector
+                will not apply styles to it.
+            </p>
+        </section>
+
+    </div>
+
+    <p>
+        This paragraph is outside the container div.
+        It will not be affected by the Child Selector.
+    </p>
+
+</body>
+</html>

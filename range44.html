@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Input Type Range</title>
+</head>
+<body>
+
+    <h1>Student Feedback Form</h1>
+
+    <p>
+        This form uses range sliders to collect feedback from students.
+        Students can rate different aspects of the training program by
+        moving the sliders to their preferred values.
+    </p>
+
+    <form>
+
+        <label for="teaching">
+            Teaching Quality (0-10):
+        </label><br>
+        <input type="range"
+               id="teaching"
+               name="teaching"
+               min="0"
+               max="10"
+               value="5">
+        <br><br>
+
+        <label for="communication">
+            Communication Skills (0-10):
+        </label><br>
+        <input type="range"
+               id="communication"
+               name="communication"
+               min="0"
+               max="10"
+               value="5">
+        <br><br>
+
+        <label for="satisfaction">
+            Overall Satisfaction (0-100):
+        </label><br>
+        <input type="range"
+               id="satisfaction"
+               name="satisfaction"
+               min="0"
+               max="100"
+               value="50">
+        <br><br>
+
+        <label for="recommendation">
+            Recommendation Score (0-10):
+        </label><br>
+        <input type="range"
+               id="recommendation"
+               name="recommendation"
+               min="0"
+               max="10"
+               value="7">
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+</body>
+</html>

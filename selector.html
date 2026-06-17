@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors Example</title>
+
+    <style>
+
+        /* Universal Selector */
+        *{
+            margin: 10px;
+            padding: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Body Selector */
+        body{
+            background-color: lightyellow;
+        }
+
+        /* Element Selector */
+        p{
+            color: green;
+            font-size: 20px;
+        }
+
+        /* Class Selector */
+        .message{
+            color: blue;
+            font-weight: bold;
+            background-color: lightcyan;
+        }
+
+        /* ID Selector */
+        #heading{
+            color: red;
+            text-align: center;
+            background-color: lightgray;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Welcome to CSS Selectors</h1>
+
+    <p>
+        This paragraph is styled using the Element Selector.
+        All paragraph tags on the page will have the same style.
+    </p>
+
+    <p class="message">
+        This paragraph uses the Class Selector.
+        Multiple elements can share the same class name.
+    </p>
+
+    <h2 class="message">
+        This heading also uses the same Class Selector.
+    </h2>
+
+    <p>
+        CSS selectors help developers apply styles efficiently
+        to web page elements.
+    </p>
+
+</body>
+</html>

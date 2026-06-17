@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Descendant Selector Example</title>
+
+    <style>
+        /* Descendant Selector */
+        .container p {
+            color: blue;
+            font-size: 20px;
+            font-weight: bold;
+            background-color: lightyellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Descendant Selector Example</h1>
+
+    <div class="container">
+        <p>This paragraph is inside the container div.</p>
+        <p>This is another paragraph inside the container.</p>
+
+        <section>
+            <p>This paragraph is inside a section, which is inside the container.</p>
+        </section>
+    </div>
+
+    <p>This paragraph is outside the container and will not be styled.</p>
+
+</body>
+</html>

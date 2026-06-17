@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+
+        <fieldset>
+            <legend>Student Information</legend>
+
+            <label for="name">Student Name:</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter Student Name" required>
+            <br><br>
+
+            <label for="father">Father's Name:</label><br>
+            <input type="text" id="father" name="father"
+                   placeholder="Enter Father's Name">
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter Email Address">
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter Phone Number">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+            <br><br>
+
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course">
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Tech</option>
+                <option>MCA</option>
+                <option>MBA</option>
+            </select>
+            <br><br>
+
+            <label>Hobbies:</label><br>
+            <input type="checkbox" name="hobby" value="Reading"> Reading
+            <input type="checkbox" name="hobby" value="Sports"> Sports
+            <input type="checkbox" name="hobby" value="Music"> Music
+            <input type="checkbox" name="hobby" value="Traveling"> Traveling
+            <br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address"
+                      name="address"
+                      rows="5"
+                      cols="40"
+                      placeholder="Enter Your Address"></textarea>
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Reset">
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
